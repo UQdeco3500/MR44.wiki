@@ -16,7 +16,7 @@
 * Haoliang Zhang (ZHLeon0404) :
 * Zhenyu Wang (ZWang47140170) :
 * Zihao Wang (VictorZihaoWang) :
-|       | contribution |
+| name | contribution |
 | :----: | :----: |
 | Xianwei Lu (UQvegetable) | 单元格 |
 | Jinfeng Li () | 单元格 |
