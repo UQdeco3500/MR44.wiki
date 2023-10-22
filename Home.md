@@ -6,11 +6,11 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
   
 ***Project Introduction***
 
-[1. Promble scape](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-scape)
-[2. Domian](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#domian)
-[3. Target audience](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#target-audience)
-[4. Concept](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#concept)
-[5. Design opportunity](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#design-opportunity)
+* [1. Promble scape](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-scape)
+* [2. Domian](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#domian)
+* [3. Target audience](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#target-audience)
+* [4. Concept](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#concept)
+* [5. Design opportunity](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#design-opportunity)
   
 ***
 ***Design Proposal***
