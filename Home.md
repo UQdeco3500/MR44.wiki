@@ -3,7 +3,8 @@
 ***Team Members***
   
 Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang. 
-  
+
+***
 ***Project Introduction***
 
 * [1. Promble scape](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-scape)
