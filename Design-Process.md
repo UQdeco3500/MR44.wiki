@@ -13,7 +13,7 @@
 ***List***
 | name | contribution |
 | :----: | :----: |
-| Xianwei Lu (UQvegetable) | * Sports, Venue Selection, Joining, etc. in Figma v1.0 & v2.0<br>* Sports, venue selection, join, exit, location, chat, etc. in HTML v1.0<br>* Wiki maintance|
+| Xianwei Lu (UQvegetable) | • Sports, Venue Selection, Joining, etc. in Figma v1.0 & v2.0<br>• Sports, venue selection, join, exit, location, chat, etc. in HTML v1.0<br>• Wiki maintance|
 | Jinfeng Li () | 单元格<br>单元格 |
 | Haoliang Zhang (ZHLeon0404) | 单元格<br>单元格 |
 | Zhenyu Wang (ZWang47140170) | 单元格<br>单元格 |
