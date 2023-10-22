@@ -17,7 +17,12 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
 ***Design Proposal***
   
 * [1. Proposal](https://github.com/UQdeco3500/MR44/wiki/Proposal)
-  
+
+***
+***Ethical Considerations***
+* [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-One)
+* [2. Security](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-Two)
+
 ***
 ***Design Prototype***
   
@@ -25,6 +30,3 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
 * [2. Stand-up Two](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-Two)
 * [3. Design Process](https://github.com/UQdeco3500/MR44/wiki/Design-Process)
 * [4. Ethical Considerations](https://github.com/UQdeco3500/MR44/wiki/Ethical-Considerations)
-
-***
-***Design Prototype***
