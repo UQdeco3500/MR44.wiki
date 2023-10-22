@@ -2,7 +2,11 @@
 ***
 ***Team Members***
   
-Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang. 
+Xianwei Lu (UQvegetable)
+Jinfeng Li ()
+Haoliang Zhang (ZHLeon0404)
+Zhenyu Wang (ZWang47140170)
+Zihao Wang (VictorZihaoWang)
 
 ***
 ***Project Introduction***
