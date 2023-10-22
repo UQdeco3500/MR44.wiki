@@ -1,0 +1,2 @@
+[Promble Space:](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#promble-space)
+There is an economic and informational deficit in healthy eating among low-income people, which has an impact on health and society as a whole.
