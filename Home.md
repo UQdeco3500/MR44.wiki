@@ -20,6 +20,7 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
 
 ***
 ***Ethical Considerations***
+
 * [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-One)
 * [2. Security](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-Two)
 
