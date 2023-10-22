@@ -25,8 +25,8 @@
 ***
 ***Ethical Considerations***
 
-* [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-One)
-* [2. Security](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-Two)
+* [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Privacy)
+* [2. Security](https://github.com/UQdeco3500/MR44/wiki/Security)
 
 ***
 ***Design Prototype***
