@@ -10,7 +10,7 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
 * [1. Promble Space](https://github.com/UQdeco3500/MR44/wiki/Promble-Space)
 * [2. Domian](https://github.com/UQdeco3500/MR44/wiki/Domain)
 * [3. Target Audience](https://github.com/UQdeco3500/MR44/wiki/Target-Audience)
-* [4. Concept](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#concept)
+* [4. Concept](https://github.com/UQdeco3500/MR44/wiki/Concept)
 * [5. Design opportunity](https://github.com/UQdeco3500/ChatGPT3500/wiki/Project-Introduction#design-opportunity)
   
 ***
