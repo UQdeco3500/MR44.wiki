@@ -18,6 +18,7 @@ Xianwei Lu, Jinfeng Li, Haoliang Zhang, Zhenyu Wang, Zihao Wang.
   
 * [1. Proposal](https://github.com/UQdeco3500/MR44/wiki/Proposal)
   
+***
 ***Design Prototype***
   
 * [1. Stand-up One](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-One)
