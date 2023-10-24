@@ -17,6 +17,6 @@
 | Jinfeng Li () | 单元格<br>单元格 |
 | Haoliang Zhang (ZHLeon0404) |• Chat prototype in Figma<br>• Realization of mobile rendering website <br>• Functionality improvement of the login screen |
 | Zhenyu Wang (ZWang47140170) | • blog, contact, evaluations, index, privacy, login (frame and layout) pages and navibar<br>• Continuous page layout optimisation based on user experience |
-| Zihao Wang (VictorZihaoWang) | 单元格<br>单元格 |
+| Zihao Wang (VictorZihaoWang) |• The prototype design of the registration interface and recharge interface is in figma <br> HTML, CSS for user profile interface <br> Create illustrations for websites, posters and video clips |
 
 
