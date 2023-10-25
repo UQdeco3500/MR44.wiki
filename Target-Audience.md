@@ -1,8 +1,6 @@
 # **Audience Segment:** 
 Campus Sports Enthusiasts and Newcomers
 
-# **Description:**
-
 ## **Demographics:**
 
 ### **Age:** 
