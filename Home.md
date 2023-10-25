@@ -1,6 +1,6 @@
 # Welcome to the MR44 wiki!  
 ***
-***Team Members***
+# ***Team Members***
   
 * Xianwei Lu (UQvegetable)
 * Jinfeng Li (pilotLL)
@@ -9,7 +9,7 @@
 * Zihao Wang (VictorZihaoWang)
 
 ***
-***Project Introduction***
+# ***Project Introduction***
 
 * [1. Promble Space](https://github.com/UQdeco3500/MR44/wiki/Promble-Space)
 * [2. Domian](https://github.com/UQdeco3500/MR44/wiki/Domain)
@@ -18,18 +18,18 @@
 * [5. Design Opportunity](https://github.com/UQdeco3500/MR44/wiki/Design-Opportunity)
   
 ***
-***Design Proposal***
+# ***Design Proposal***
   
 * [1. Proposal](https://github.com/UQdeco3500/MR44/wiki/Proposal)
 
 ***
-***Ethical Considerations***
+# ***Ethical Considerations***
 
 * [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Privacy)
 * [2. Security](https://github.com/UQdeco3500/MR44/wiki/Security)
 
 ***
-***Design Prototype***
+# ***Design Prototype***
   
 * [1. Stand-up One](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-One)
 * [2. Stand-up Two](https://github.com/UQdeco3500/MR44/wiki/Stand‐up-Two)
