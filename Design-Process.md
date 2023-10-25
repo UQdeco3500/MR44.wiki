@@ -60,7 +60,7 @@
 
 ***
 ***Summary***
-***Problem/Opportunity Space**     
+ ***Problem/Opportunity Space**     
   Design a website to help students quickly book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
 ***Solution**   
   Chat & Share & Feedback & Booking  
