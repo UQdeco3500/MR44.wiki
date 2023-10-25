@@ -20,30 +20,30 @@
     - Click your favourite venue on the table.
 
   - I Am Here! (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/I_am_here.html)
-    - Click <I AM HERE> to let the system get your real-time location.
-    - Click <RESERVE> to reserve a space.
-    - Click <SHARE> to share the venue with your friend.
+    - Click [I AM HERE!] to let the system get your real-time location.
+    - Click [RESERVE] to reserve a space.
+    - Click [SHARE] to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Join (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/join.html)
-    - Click <JOIN> to join the team and see the strangers.
-    - Click <SHARE> to share the venue with your friend.
+    - Click [JOIN] to join the team and see the strangers.
+    - Click [SHARE] to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Exit (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/exit.html)
-    - Click <EXIT> to exit the venue and jump to the feedback page.
-    - Click <SHARE> to share the venue with your friend.
+    - Click [EXIT] to exit the venue and jump to the feedback page.
+    - Click [SHARE] to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Feedback (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/evaluations.html)
-    - Click <Submit> to submit your experience.
+    - Click [Submit] to submit your experience.
 
   - Profile of Myself (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile2.html)
-    - Click <Profile> to change the nickname.
+    - Click [Profile] to change the nickname.
     - Click the avatar in the friend list to chat with your friend.
 
   - Profile of Other Users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
-    - Click <Profile> to change the nickname.
+    - Click [Profile] to change the nickname.
     - Click the avatar in the friend list to see others' profiles.
 
   - Reservation (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/appointment.html)
@@ -56,7 +56,7 @@
     - See our privacy policy here.
 
   - Chat (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/chat_1_1.html)
-    - Reply <good> or <bad> or <table tennis> with Allen, then he will talk to you.
+    - Reply [good] or [bad] or [table tennis] with Allen, then he will talk to you.
 
 ***
 ***Summary***
