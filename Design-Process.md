@@ -34,9 +34,19 @@
   - Profile of Myself (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile2.html)
     - Click <Profile> to change the nickname
     - Click avatar in the friend list to chat with your friend
-  - Profile of other users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
+  - Profile of Other Users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
     - Click <Profile> to change the nickname
-    - Click avatar in the friend list to chat with your friend
+    - Click avatar in the friend list to see others profile
+  - Chat (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/chat_1_1.html)
+    - Reply <good> or <bad> with Allen, then he will talk to you
+    - Reply <table tennis> with Allen, he will invite you to play table tennis. You can click the img to the venue page.
+  - Reservation (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/appointment.html)
+    - Click event to cancel your reservation
+  - Blog (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/blog.html)
+    - See some news here
+  - Privacy Policy (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/privacy.html)
+    - See our privacy policy here
+
 
 
 ***
