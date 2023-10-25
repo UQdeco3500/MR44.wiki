@@ -1,6 +1,6 @@
 * [***Prototype***](https://github.com/UQdeco3500/MR44/tree/main/prototype)
 
-Our low-fidelity model was created by hand-drawing in conjunction with Figma, and will be modified and iterated upon, and finally completed in high-fidelity using HTML and CSS.
+Our low-fidelity model was created by hand-drawing in conjunction with Figma and will be modified and iterated upon and finally completed in high-fidelity using HTML and CSS.
 
 ***   
 * [***Questionnaires***](https://github.com/UQdeco3500/MR44/tree/main/Stand-up%20One/Questionnaires)
