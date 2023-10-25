@@ -1,4 +1,4 @@
-* [***PowerPoint***](https://github.com/UQdeco3500/MR44/tree/main/Proposal)
+* # [***PowerPoint***](https://github.com/UQdeco3500/MR44/tree/main/Proposal)
 
 Our research aims to increase group sport participation for sport-loving students at the University of Queensland.
  
