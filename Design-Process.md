@@ -11,7 +11,7 @@
 
 * **Instructions**
   - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
-    - hello
+    - Credentials(Student number:_**s1234567**_ Password:_**123456**_)
 
 ***
 ***Summary***
