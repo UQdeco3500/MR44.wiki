@@ -8,6 +8,7 @@ https://youtu.be/02w62fXI4Y8
 
 ![](https://github.com/UQdeco3500/MR44/blob/main/prototype/Prototype%20HTML.png)
 
+https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/blog.html#
 ***
 # ***Flyer***
 
