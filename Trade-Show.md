@@ -13,3 +13,8 @@ https://youtu.be/02w62fXI4Y8
 
 ![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/A4%20-%20Outside.png)
 ![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/A4%20-%20Inside.png)
+
+***
+***Poster***
+
+![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/MR44_Poster.png)
