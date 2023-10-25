@@ -14,25 +14,25 @@
     - Credentials (Student number:_**s1234567**_ Password:_**123456**_)
 
   - Sports Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/sports.html)
-    - Click your favorite sport img.
+    - Click your favorite sports image.
 
   - Venue Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/venue.html)
-    - Click your favorite venue in the table.
+    - Click your favourite venue on the table.
 
   - I Am Here! (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/I_am_here.html)
     - Click <I AM HERE!> to let the system get your real-time location.
     - Click <RESERVE> to reserve a space.
-    - Click <SHARE> to share the venue to your friend.
+    - Click <SHARE> to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Join (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/join.html)
     - Click <JOIN> to join the team and see the strangers.
-    - Click <SHARE> to share the venue to your friend.
+    - Click <SHARE> to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Exit (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/exit.html)
     - Click <EXIT> to exit the venue and jump to the feedback page.
-    - Click <SHARE> to share the venue to your friend.
+    - Click <SHARE> to share the venue with your friend.
     - Click users in the table to see their profiles.
 
   - Feedback (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/evaluations.html)
@@ -40,11 +40,11 @@
 
   - Profile of Myself (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile2.html)
     - Click <Profile> to change the nickname.
-    - Click avatar in the friend list to chat with your friend.
+    - Click the avatar in the friend list to chat with your friend.
 
   - Profile of Other Users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
     - Click <Profile> to change the nickname.
-    - Click avatar in the friend list to see others profile.
+    - Click the avatar in the friend list to see others' profiles.
 
   - Reservation (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/appointment.html)
     - Click event to cancel your reservation.
@@ -57,14 +57,14 @@
 
   - Chat (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/chat_1_1.html)
     - Reply <good> or <bad> with Allen, then he will talk to you.
-    - Reply <table tennis> with Allen, he will invite you to play table tennis. You can click the img to the venue page.      
+    - Reply <table tennis> with Allen; he will invite you to play table tennis. You can click the image on the venue page.      
 
 
 
 ***
 ***Summary***
 * **Problem/Opportunity Space**     
-  Design a website to help students easily book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
+  Design a website to help students quickly book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
 * **Solution**   
   Chat & Share & Feedback & Booking  
   Users can _**converse**_ and _**interact**_ with each other through Chat, Share, Feedback and Booking, invite friends to join them based on their _**presence**_ for a workout and rate their partners and venues after the workout for other users to refer to.
@@ -81,7 +81,7 @@
 | name | contribution |
 | :----: | :----: |
 | Xianwei Lu (UQvegetable) | • Sports, Venue Selection, Joining, etc. in Figma v1.0 & v2.0<br>• Sports, venue selection, join, exit, location, chat, etc. in HTML v1.0<br>• Wiki maintance|
-| Jinfeng Li (pilotLL) | • Project demonstrations and presentations<br>• Partial user interviews<br>• Friends List, User Profile, Chat box in Figma v2.0, Page maintance in HTML|
+| Jinfeng Li (pilotLL) | • Project demonstrations and presentations<br>• Partial user interviews<br>• Friends List, User Profile, Chat box in Figma v2.0, Page maintenance in HTML|
 | Haoliang Zhang (ZHLeon0404) |• Chat prototype in Figma<br>• Realization of mobile rendering website <br>• Functionality improvement of the login screen |
 | Zhenyu Wang (ZWang47140170) | • blog, contact, evaluations, index, privacy, login (frame and layout) pages and navibar<br>• Continuous page layout optimisation based on user experience |
 | Zihao Wang (VictorZihaoWang) |• The prototype design of the registration interface and recharge interface is in figma <br> • HTML, CSS for user profile interface <br> • Create illustrations for websites, posters and video clips |
