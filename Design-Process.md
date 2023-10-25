@@ -12,40 +12,52 @@
 * **Instructions**
   - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
     - Credentials (Student number:_**s1234567**_ Password:_**123456**_)
+
   - Sports Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/sports.html)
-    - Click your favorite sport img
+    - Click your favorite sport img.
+
   - Venue Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/venue.html)
-    - Click your favorite venue in the table
+    - Click your favorite venue in the table.
+
   - I Am Here! (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/I_am_here.html)
-    - Click <I AM HERE!> to the join page
-    - Click <RESERVE> to reserve a space
-    - Click <SHARE> to share the venue to your friend
-    - Click users in the table to see their profiles
+    - Click <I AM HERE!> to let the system get your real-time location.
+    - Click <RESERVE> to reserve a space.
+    - Click <SHARE> to share the venue to your friend.
+    - Click users in the table to see their profiles.
+
   - Join (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/join.html)
-    - Click <JOIN> to join the team and see the strangers
-    - Click <SHARE> to share the venue to your friend
-    - Click users in the table to see their profiles
+    - Click <JOIN> to join the team and see the strangers.
+    - Click <SHARE> to share the venue to your friend.
+    - Click users in the table to see their profiles.
+
   - Exit (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/exit.html)
-    - Click <EXIT> to exit the venue and jump to the feedback page
-    - Click <SHARE> to share the venue to your friend
-    - Click users in the table to see their profiles
+    - Click <EXIT> to exit the venue and jump to the feedback page.
+    - Click <SHARE> to share the venue to your friend.
+    - Click users in the table to see their profiles.
+
   - Feedback (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/evaluations.html)
-    - Click <Submit> to submit your experience
+    - Click <Submit> to submit your experience.
+
   - Profile of Myself (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile2.html)
-    - Click <Profile> to change the nickname
-    - Click avatar in the friend list to chat with your friend
+    - Click <Profile> to change the nickname.
+    - Click avatar in the friend list to chat with your friend.
+
   - Profile of Other Users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
-    - Click <Profile> to change the nickname
-    - Click avatar in the friend list to see others profile
+    - Click <Profile> to change the nickname.
+    - Click avatar in the friend list to see others profile.
+
   - Chat (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/chat_1_1.html)
-    - Reply <good> or <bad> with Allen, then he will talk to you
-    - Reply <table tennis> with Allen, he will invite you to play table tennis. You can click the img to the venue page
+    - Reply <good> or <bad> with Allen, then he will talk to you.
+    - Reply <table tennis> with Allen, he will invite you to play table tennis. You can click the img to the venue page.
+
   - Reservation (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/appointment.html)
-    - Click event to cancel your reservation
+    - Click event to cancel your reservation.
+
   - Blog (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/blog.html)
-    - See some news here
+    - See some news here.
+
   - Privacy Policy (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/privacy.html)
-    - See our privacy policy here
+    - See our privacy policy here.
 
 
 
