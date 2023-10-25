@@ -20,7 +20,7 @@
     - Click your favourite venue on the table.
 
   - I Am Here! (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/I_am_here.html)
-    - Click <I AM HERE!> to let the system get your real-time location.
+    - Click <I AM HERE> to let the system get your real-time location.
     - Click <RESERVE> to reserve a space.
     - Click <SHARE> to share the venue with your friend.
     - Click users in the table to see their profiles.
