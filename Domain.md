@@ -1,1 +1,1 @@
-The Domain of this project is sport and venue management, which mainly Provide real-time user location and venue information for UQ students, offering them more opportunities to participate in group sports.
+The project aims to help UQ students find and participate in group sports activities by providing real-time information on user locations and venues.
