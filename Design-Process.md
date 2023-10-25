@@ -3,13 +3,13 @@
 ![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/MR44_Poster.png)
 
 ***
-***Prototype***
+# ***Prototype***
 
 ![](https://github.com/UQdeco3500/MR44/blob/main/prototype/Prototype%20HTML.png)
 
 * **Website**: https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/index.html
 
-***Instructions**
+# ***Instructions**
   - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
     - Credentials (Student number:_**s1234567**_ Password:_**123456**_)
 
@@ -59,7 +59,7 @@
     - Reply [good] or [bad] or [table tennis] with Allen, then he will talk to you. Click img to join Allen!
 
 ***
-***Summary***
+# ***Summary***
  ***Problem/Opportunity Space**     
   Design a website to help students quickly book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
 ***Solution**   
@@ -71,7 +71,7 @@
 
 
 ***
-***Process***
+# ***Process***
 
 ![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/Process.png)<br>Initially, we are targeting users who are eager to find exercise partners characterised by a love of group exercise and dedicated exercise time. The main goal of our app is to simplify the organisation of multi-person sports and encourage broader participation. It works with stadium providers to display available venues and related information. Users can view other people's involvement, invite each other and share costs within the app. Discounts are available for users who participate more and use the venue longer. To ensure genuine participation, the app verifies users' presence and activity by requiring them to sign in at the venue and wear a motion-recognition device. Not only does this approach help users find like-minded sports partners and reduce costs, but it also benefits venue providers by offering discounts to attract users at less busy times, thereby increasing venue utilisation and profitability.<br>
 
@@ -85,7 +85,7 @@ Since week 9, we have been working on implementing our high-fidelity model into 
 
 
 ***
-***Team Collaboration***
+# ***Team Collaboration***
 | name | contribution |
 | :----: | :----: |
 | Xianwei Lu (UQvegetable) | • Sports, Venue Selection, Joining, etc. in Figma v1.0 & v2.0<br>• Sports, venue selection, join, exit, location, chat, etc. in HTML v1.0<br>• Wiki maintance|
