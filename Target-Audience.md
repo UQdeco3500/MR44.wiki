@@ -4,7 +4,7 @@ Campus Sports Enthusiasts and Newcomers
 ## **Demographics:**
 
 ### **Age:** 
-Predominantly 18-25, which encompasses the typical age range of undergraduate and some graduate students.
+Predominantly 18-28, which encompasses the typical age range of undergraduate and some graduate students.
 ### **Gender:** 
 All genders, with the platform aiming to be inclusive of everyone interested in sports.
 ### **Education:** 
