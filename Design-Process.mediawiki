@@ -14,7 +14,7 @@
     - Credentials (Student number:_**s1234567**_ Password:_**123456**_)
 
   - Sports Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/sports.html)
-    - Click your favorite sports image.
+    - Click the image of your favourite sport.
 
   - Venue Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/venue.html)
     - Click your favourite venue on the table.
