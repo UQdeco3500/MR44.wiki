@@ -6,7 +6,7 @@
 ***
 ***Summary***
 * test
-  * ok
+  ok
 
 ***
 ***Process***
