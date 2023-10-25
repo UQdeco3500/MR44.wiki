@@ -56,7 +56,7 @@
     - See our privacy policy here.
 
   - Chat (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/chat_1_1.html)
-    - Reply <good> || <bad> || <table tennis> with Allen, then he will talk to you.
+    - Reply <good> or <bad> or <table tennis> with Allen, then he will talk to you.
 
 ***
 ***Summary***
