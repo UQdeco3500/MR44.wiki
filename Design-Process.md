@@ -5,7 +5,7 @@
 ![](https://github.com/UQdeco3500/MR44/blob/main/prototype/Prototype%20HTML.png)
 ***
 ***Summary***
-* Problem/Opportunity Space     
+* **Problem/Opportunity Space**     
   Design a website to help students easily book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
 * Solution   
   Chat & Share & Feedback & Booking  
