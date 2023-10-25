@@ -7,7 +7,7 @@
 
 ![](https://github.com/UQdeco3500/MR44/blob/main/prototype/Prototype%20HTML.png)
 
-# * **Website**: https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/index.html
+* **Website**: https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/index.html
 
 # * **Instructions**
   - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
@@ -85,7 +85,7 @@ Since week 9, we have been working on implementing our high-fidelity model into 
 
 
 ***
-# ***List***
+# ***Team Collaboration***
 | name | contribution |
 | :----: | :----: |
 | Xianwei Lu (UQvegetable) | • Sports, Venue Selection, Joining, etc. in Figma v1.0 & v2.0<br>• Sports, venue selection, join, exit, location, chat, etc. in HTML v1.0<br>• Wiki maintance|
