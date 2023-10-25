@@ -60,8 +60,7 @@
     - Reply <table tennis> with Allen, he will invite you to play table tennis. You can click the img to the venue page.
 
 
-
-
+<br>
 ***
 ***Summary***
 * **Problem/Opportunity Space**     
