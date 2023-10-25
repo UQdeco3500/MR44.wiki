@@ -72,7 +72,16 @@
 
 ***
 ***Process***
-![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/Process.png)
+![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/Process.png)<br>Initially, we are targeting users who are eager to find exercise partners characterised by a love of group exercise and dedicated exercise time. The main goal of our app is to simplify the organisation of multi-person sports and encourage broader participation. It works with stadium providers to display available venues and related information. Users can view other people's involvement, invite each other and share costs within the app. Discounts are available for users who participate more and use the venue longer. To ensure genuine participation, the app verifies users' presence and activity by requiring them to sign in at the venue and wear a motion-recognition device. Not only does this approach help users find like-minded sports partners and reduce costs, but it also benefits venue providers by offering discounts to attract users at less busy times, thereby increasing venue utilisation and profitability.<br>
+
+
+In week 8 of the studio, we got some great advice from Tutor Rosti. First of all, our target group is too vague and broad, which is not favourable for us to do user surveys and research. Secondly, the feature of getting coupons and top-ups will make the user movement not pure, which will happen to be problematic. For example, they are more inclined to get coupons than to participate in multi-player campaigns.<br>
+
+
+After thoughtful discussion and research within our team, we have iteratively upgraded our product. Our domain/problem space remains unchanged. We have named our product ‘UQ SPORT Finder’, which acts as a supplementary social sports app for UQ sports. We have refined our intended audience to UQ students who wish to book multi-player sports events and provide venue feedback. This refinement makes our user research and evaluation more specific and comprehensive. Additionally, we have decided to eliminate features such as recharge and discount coupons, transitioning towards a free implementation of in-school sports venue reservations.<br>
+
+Since week 9, we have been working on implementing our high-fidelity model into a website, utilising SCSS. We have meticulously divided the work within our group. To ensure that users are genuine UQ students, logging into our app using a school account is mandatory. This aspect involves account security, necessitating collaboration with official entities, so we created a mock-up using a fake account for modelling purposes. We also contemplated ways to motivate students to exercise more and, as a result, designed an interactive friend chat feature. Users can extend exercise invitations via the chat interface, fostering a sense of motivation and encouragement among peers. Concurrently, we devised an interface allowing users to rate the sports venues, facilitating the collection of students' feedback and suggestions for venue improvements. We are confident that students will be proactive in providing valuable insights. Crucially, to ensure that every user acknowledges our privacy policy, we incorporated a checkbox on the login screen. Users must tick this box to confirm that they have read and understood our privacy policy before logging in.<br>
+
 
 ***
 ***List***
