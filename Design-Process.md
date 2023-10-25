@@ -85,7 +85,7 @@ Since week 9, we have been working on implementing our high-fidelity model into 
 
 ## **Limitation**  
 
-  - The limitation of our design is that not all students will join the sport through our website, so the real-time number of people in the venues shown on the website may be incorrect. To solve this problem, it might be possible for users who have already arrived at the venues to submit to the system the real number of people participating in the sport, so that it can be updated in real time. In the meantime, as we don't really have a connection with the school venues, the data in the software is not directly extracted from the database, only simulated.
+The limitation of our design is that not all students will join the sport through our website, so the real-time number of people in the venues shown on the website may be incorrect. To solve this problem, it might be possible for users who have already arrived at the venues to submit to the system the real number of people participating in the sport, so that it can be updated in real time. In the meantime, as we don't really have a connection with the school venues, the data in the software is not directly extracted from the database, only simulated.
 
 ***
 # ***Team Collaboration***
