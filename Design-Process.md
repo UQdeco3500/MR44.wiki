@@ -7,7 +7,7 @@
 ***Summary***
 * **Problem/Opportunity Space**     
   Design a website to help students easily book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
-* Solution   
+* **Solution**   
   Chat & Share & Feedback & Booking  
   Users can _**converse**_ and _**interact**_ with each other through Chat, Share, Feedback and Booking, invite friends to join them based on their _**presence**_ for a workout and rate their partners and venues after the workout for other users to refer to.
 
