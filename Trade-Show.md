@@ -1,6 +1,12 @@
 ***Video***
+[Video](https://youtu.be/02w62fXI4Y8)
 
-![](https://github.com/UQdeco3500/Monalisa/blob/main/video/manual.mp4)
 
 ***
 ***Prototype***
+![](https://github.com/UQdeco3500/MR44/blob/main/prototype/Prototype%20HTML.png)
+
+***
+***Flyer***
+![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/A4%20-%20Outside.png)
+![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/A4%20-%20Inside.png)
