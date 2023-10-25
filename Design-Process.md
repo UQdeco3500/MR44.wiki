@@ -11,7 +11,33 @@
 
 * **Instructions**
   - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
-    - Credentials(Student number:_**s1234567**_ Password:_**123456**_)
+    - Credentials (Student number:_**s1234567**_ Password:_**123456**_)
+  - Sports Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/sports.html)
+    - Click your favorite sport img
+  - Venue Selection (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/venue.html)
+    - Click your favorite venue in the table
+  - I Am Here! (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/I_am_here.html)
+    - Click <I AM HERE!> to the join page
+    - Click <RESERVE> to reserve a space
+    - Click <SHARE> to share the venue to your friend
+    - Click users in the table to see their profiles
+  - Join (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/join.html)
+    - Click <JOIN> to join the team and see the strangers
+    - Click <SHARE> to share the venue to your friend
+    - Click users in the table to see their profiles
+  - Exit (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/exit.html)
+    - Click <EXIT> to exit the venue and jump to the feedback page
+    - Click <SHARE> to share the venue to your friend
+    - Click users in the table to see their profiles
+  - Feedback (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/evaluations.html)
+    - Click <Submit> to submit your experience
+  - Profile of Myself (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile2.html)
+    - Click <Profile> to change the nickname
+    - Click avatar in the friend list to chat with your friend
+  - Profile of other users (https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile3.html & https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/user_profile.html)
+    - Click <Profile> to change the nickname
+    - Click avatar in the friend list to chat with your friend
+
 
 ***
 ***Summary***
