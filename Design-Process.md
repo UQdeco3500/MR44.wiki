@@ -72,6 +72,7 @@
 
 ***
 ***Process***
+
 ![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/Process.png)<br>Initially, we are targeting users who are eager to find exercise partners characterised by a love of group exercise and dedicated exercise time. The main goal of our app is to simplify the organisation of multi-person sports and encourage broader participation. It works with stadium providers to display available venues and related information. Users can view other people's involvement, invite each other and share costs within the app. Discounts are available for users who participate more and use the venue longer. To ensure genuine participation, the app verifies users' presence and activity by requiring them to sign in at the venue and wear a motion-recognition device. Not only does this approach help users find like-minded sports partners and reduce costs, but it also benefits venue providers by offering discounts to attract users at less busy times, thereby increasing venue utilisation and profitability.<br>
 
 
