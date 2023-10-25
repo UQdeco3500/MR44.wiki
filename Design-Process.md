@@ -8,7 +8,12 @@
 * Problem/Opportunity Space     
   Design a website to help students easily book multi-player sports appointments while also allowing them to share and view feedback on the sports venue.
 * Solution   
-  hello world!
+  Chat & Share & Feedback & Booking
+  Users can converse and interact with each other through Chat, Share, Feedback and Booking, invite friends to join them based on their presence for a workout and rate their partners and venues after the workout for other users to refer to.
+
+  Location
+  Activity traces can be used to locate and share with other users to let them know who is exercising there, as well as identify the user's location through the location-aware feature, which allows the user to see what strangers are in the vicinity of the venue once they arrive, protecting the privacy of all users.
+
 
 ***
 ***Process***
