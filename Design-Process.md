@@ -10,7 +10,7 @@
 * **Website**: https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/index.html
 
 * **Instructions**
-  - Login(Access: https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
+  - Login(https://uqdeco3500.github.io/MR44/Stand-up%20Two/MR44/login.html)
     - hello
 
 ***
