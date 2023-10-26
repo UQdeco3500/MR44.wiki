@@ -40,7 +40,7 @@ UQ Sport. (2023). [Photograph of soccer]. <br>
 https://scontent-syd2-1.xx.fbcdn.net/v/t39.30808-6/374213833_693151596172204_1267695266993414999_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=5f2048&_nc_ohc=TMfPwt1T3YkAX9NLzdR&_nc_ht=scontent-syd2-1.xx&oh=00_AfA_jmkL9-XduDvc9OMJYHK3m-WeUD8MJxsU7xj1ceco9A&oe=65405B50
 
 UQ Sport. (n.d.). [Photograph of Indoor volleyball]. <br>
-https://twitter.com/UQSport/status/1014080496995688448?s=20
+https://x.com/UQSport/status/1014080496995688448?s=20
 
 UQ Sport table tennis. (n.d.). [Photograph of venue1]. <br>
 https://static.wixstatic.com/media/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg/v1/fill/w_490,h_367,al_c,q_80,usm_0.66_1.00_0.01/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg
