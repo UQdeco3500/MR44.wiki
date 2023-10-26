@@ -3,6 +3,9 @@
 Queensland Athletics (n.d.). [Logo of UQ Sport]. <br>
 https://database.gojaro.com/img/uqsport%20new%20logo4.jpg
 
+The University of Queensland Tennis Club. (n.d.). [Photograph of Tennis]. <br>
+https://www.uqtc.org.au/sites/default/files/imagecache/fullsize/images/photos/016%20%5B1600x1200%5D.JPG
+
 University of Queensland Volleyball Club. (n.d.). [Photograph of volleyball]. <br>
 https://scontent-syd2-1.xx.fbcdn.net/v/t39.30808-6/306927650_625142475981012_6887825332570820698_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=5f2048&_nc_ohc=4Xrz-oOARx0AX_tlmkD&_nc_ht=scontent-syd2-1.xx&oh=00_AfDUmjqOwz0oSDTubOdtJ3QXD9dL7ABVSC4kaPlDBKUgnw&oe=653F149D
 
@@ -34,16 +37,13 @@ UQ Sport. (n.d.). [Photograph of Rowing]. <br>
 https://uqsport.com.au/news
 
 UQ Sport. (n.d.). [Photograph of soccer]. <br>
-https://uqsport.com.au
+https://scontent-syd2-1.xx.fbcdn.net/v/t39.30808-6/374213833_693151596172204_1267695266993414999_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=5f2048&_nc_ohc=TMfPwt1T3YkAX9NLzdR&_nc_ht=scontent-syd2-1.xx&oh=00_AfA_jmkL9-XduDvc9OMJYHK3m-WeUD8MJxsU7xj1ceco9A&oe=65405B50
 
 UQ Sport. (n.d.). [Photograph of Indoor volleyball]. <br>
 https://uqsport.com.au
 
-UQ Sport. (n.d.). [Photograph of Tennis]. <br>
-https://uqsport.com.au
-
 UQ Sport table tennis. (n.d.). [Photograph of venue1]. <br>
-https://static.wixstatic.com/media/530527_3f0b955d…o/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg
+https://static.wixstatic.com/media/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg/v1/fill/w_490,h_367,al_c,q_80,usm_0.66_1.00_0.01/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg
 
 UQ Sport table tennis. (n.d.). [Photograph of table tennis]. <br>
 https://static.wixstatic.com/media/530527_e1d35ba05a6f4a72a0a0b8eab21219a5~mv2.jpg/v1/fill/w_825,h_619,al_c,q_85,usm_0.66_1.00_0.01/530527_e1d35ba05a6f4a72a0a0b8eab21219a5~mv2.jpg
