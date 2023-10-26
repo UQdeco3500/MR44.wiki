@@ -3,6 +3,9 @@
 Queensland Athletics (n.d.). [Logo of UQ Sport]. <br>
 https://database.gojaro.com/img/uqsport%20new%20logo4.jpg
 
+University of Queensland Volleyball Club. (n.d.). [Photograph of volleyball]. <br>
+https://scontent-syd2-1.xx.fbcdn.net/v/t39.30808-6/306927650_625142475981012_6887825332570820698_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=5f2048&_nc_ohc=4Xrz-oOARx0AX_tlmkD&_nc_ht=scontent-syd2-1.xx&oh=00_AfDUmjqOwz0oSDTubOdtJ3QXD9dL7ABVSC4kaPlDBKUgnw&oe=653F149D
+
 UQ Sport. (2022). [Photograph of speaker]. <br>
 https://uqsport.com.au/wp-content/uploads/2022/10/UQ_Sport_2022_10_13_036-1536x1025.jpg
 
@@ -27,8 +30,11 @@ https://uqsport.com.au/news/
 UQ Sport. (2018). [Photograph of athlete]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/adult-athlete.jpg
 
-UQ Sport. (n.d.). [Photograph of volleyball]. <br>
-https://uqsport.com.au/news/
-
 UQ Sport. (n.d.). [Photograph of Rowing]. <br>
 https://uqsport.com.au/news/
+
+UQ Sport table tennis. (n.d.). [Photograph of venue1]. <br>
+https://static.wixstatic.com/media/530527_3f0b955d…o/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg
+
+UQ Sport table tennis. (n.d.). [Photograph of table tennis]. <br>
+https://static.wixstatic.com/media/530527_e1d35ba05a6f4a72a0a0b8eab21219a5~mv2.jpg/v1/fill/w_825,h_619,al_c,q_85,usm_0.66_1.00_0.01/530527_e1d35ba05a6f4a72a0a0b8eab21219a5~mv2.jpg
