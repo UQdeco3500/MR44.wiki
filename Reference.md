@@ -25,7 +25,7 @@ UQ Sport. (n.d.). [Photograph of basketball]. <br>
 https://uqsport.com.au
 
 UQ Sport. (n.d.). [Photograph of Hockey]. <br>
-https://uqsport.com.au/news
+https://uqsport.com.au/wp-content/uploads/2019/10/Hockey-1488-x-581-1.png
 
 UQ Sport. (2018). [Photograph of athlete]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/adult-athlete.jpg
