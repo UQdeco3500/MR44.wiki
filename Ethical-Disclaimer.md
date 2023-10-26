@@ -24,6 +24,12 @@ We want to bring users with the same interests together through our event bookin
 
 ***
 # **UNETHICAL SITUATIONS WITH OUR DESIGN...**
+Overcollection of data: The personal information we collect from our users may contain information that is not used, and only data that is absolutely necessary to provide the service or complete the activity should be collected.
+
+Requesting real-time user location: Our processes require real-time location of users, but some users may not want to provide us with real-time location.
+
+Viewing information about strangers: Our users' information is available to everyone, but users should have the right to choose whether or not to disclose their information to others.
+
 
 ***
 # **WE TAKE RESPONSIBILITY FOR...**
