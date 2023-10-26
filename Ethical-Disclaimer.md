@@ -1,12 +1,14 @@
 # **THE CURRENT SITUATION IS...**
 
-our web page asks for the user's school number and password for authentication purposes, and also records the user's name, age, hobbies, and other information. The user's location information is also requested when the user participates in an activity.
+Our web page asks for the user's school number and password for authentication purposes, and also records the user's name, age, hobbies, and other information. The user's location information is also requested when the user participates in an activity.
 
 ***
 # **THE STAKEHOLDERS ARE...**
 
 ***
 # **OUR DESIGN INTENTIONS ARE...**
+
+We want to bring users with the same interests together through our event booking system. Basically, what we're doing is streamlining the process of organizing a multiplayer campaign and encouraging more users to join a group campaign.
 
 ***
 # **UNETHICAL SITUATIONS WITH OUR DESIGN...**
