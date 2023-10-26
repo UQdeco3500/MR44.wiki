@@ -22,16 +22,25 @@ UQ Sport. (2018). [Photograph of badminton]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/badminton.jpg
 
 UQ Sport. (n.d.). [Photograph of basketball]. <br>
-https://uqsport.com.au/news/
+https://uqsport.com.au
 
 UQ Sport. (n.d.). [Photograph of Hockey]. <br>
-https://uqsport.com.au/news/
+https://uqsport.com.au
 
 UQ Sport. (2018). [Photograph of athlete]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/adult-athlete.jpg
 
 UQ Sport. (n.d.). [Photograph of Rowing]. <br>
-https://uqsport.com.au/news/
+https://uqsport.com.au
+
+UQ Sport. (n.d.). [Photograph of soccer]. <br>
+https://uqsport.com.au
+
+UQ Sport. (n.d.). [Photograph of Indoor volleyball]. <br>
+https://uqsport.com.au
+
+UQ Sport. (n.d.). [Photograph of Tennis]. <br>
+https://uqsport.com.au
 
 UQ Sport table tennis. (n.d.). [Photograph of venue1]. <br>
 https://static.wixstatic.com/media/530527_3f0b955d…o/530527_3f0b955dbe034e33913004f531fdc71d~mv2.jpg
