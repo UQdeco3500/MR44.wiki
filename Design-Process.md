@@ -95,6 +95,6 @@ The limitation of our design is that not all students will join the sport throug
 | Jinfeng Li (pilotLL) | • Project demonstrations and presentations<br>• Partial user interviews<br>• Friends List, User Profile, Chat box in Figma v2.0, Page maintenance in HTML|
 | Haoliang Zhang (ZHLeon0404) |• Low Prototype<br>• Chat prototype in Figma<br>• Realization of mobile rendering website <br>• Functionality improvement of the login screen |
 | Zhenyu Wang (ZWang47140170) | • blog, contact, evaluations, index, privacy, login (frame and layout) pages and navibar<br>• Continuous page layout optimisation based on user experience |
-| Zihao Wang (VictorZihaoWang) |•Project proposal ppt production<br>• The prototype design of the registration interface and recharge interface is in figma <br> • HTML, CSS for user profile interface <br> • Create illustrations for websites, posters,flyer and video clips |
+| Zihao Wang (VictorZihaoWang) |•Project proposal ppt production<br>• The prototype design of the registration interface and recharge interface is in figma <br> • HTML, CSS for user profile interface <br> • Create illustrations for websites, Design posters and flyer, video clips |
 
 
