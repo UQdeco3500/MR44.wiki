@@ -25,7 +25,7 @@
 ***
 # ***Ethical Considerations***
 
-* [1. Ethical Disclaimer](https://github.com/UQdeco3500/MR44/wiki/Privacy)
+* [1. Ethical Disclaimer](https://github.com/UQdeco3500/MR44/wiki/Ethical-Disclaimer)
 * [2. Privacy](https://github.com/UQdeco3500/MR44/wiki/Privacy)
 * [3. Security](https://github.com/UQdeco3500/MR44/wiki/Security)
 
