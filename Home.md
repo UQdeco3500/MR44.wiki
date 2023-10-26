@@ -25,8 +25,9 @@
 ***
 # ***Ethical Considerations***
 
-* [1. Privacy](https://github.com/UQdeco3500/MR44/wiki/Privacy)
-* [2. Security](https://github.com/UQdeco3500/MR44/wiki/Security)
+* [1. Ethical Disclaimer](https://github.com/UQdeco3500/MR44/wiki/Privacy)
+* [2. Privacy](https://github.com/UQdeco3500/MR44/wiki/Privacy)
+* [3. Security](https://github.com/UQdeco3500/MR44/wiki/Security)
 
 ***
 # ***Design Prototype***
