@@ -25,7 +25,7 @@ UQ Sport. (2018). [Photograph of badminton]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/badminton.jpg
 
 UQ Sport. (n.d.). [Photograph of basketball]. <br>
-https://uqsport.com.au
+https://life.uq.edu.au/files/69033/uqslam2020_073-3.jpg
 
 UQ Sport. (n.d.). [Photograph of Hockey]. <br>
 https://uqsport.com.au/wp-content/uploads/2019/10/Hockey-1488-x-581-1.png
@@ -34,7 +34,7 @@ UQ Sport. (2018). [Photograph of athlete]. <br>
 https://uqsport.com.au/wp-content/uploads/2018/05/adult-athlete.jpg
 
 UQ Sport. (n.d.). [Photograph of Rowing]. <br>
-https://uqsport.com.au/news
+https://snapwidget.com/v/sw/1833794193346392520_968608981
 
 UQ Sport. (2023). [Photograph of soccer]. <br>
 https://scontent-syd2-1.xx.fbcdn.net/v/t39.30808-6/374213833_693151596172204_1267695266993414999_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=5f2048&_nc_ohc=TMfPwt1T3YkAX9NLzdR&_nc_ht=scontent-syd2-1.xx&oh=00_AfA_jmkL9-XduDvc9OMJYHK3m-WeUD8MJxsU7xj1ceco9A&oe=65405B50
