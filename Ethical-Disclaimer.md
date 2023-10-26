@@ -6,7 +6,7 @@ Our web page asks for the user's school number and password for authentication p
 # **THE STAKEHOLDERS ARE...**
 With regards to this website, there are actually a number of stakeholders involved here which can be categorised as follows:
 
-1. users: these are the end users of the website, both individuals and groups, who use the website to book sports activities, view timetables, etc.
+1. Users: these are the end users of the website, both individuals and groups, who use the website to book sports activities, view timetables, etc.
 
 2. Sports Venue/Venue Managers: These are the people who are responsible for the provision of venues for sports activities such as sports centres, courts, swimming pools, etc. They can use the website to manage the booking and scheduling of venues. They can use the website to manage venue bookings and scheduling and get more guests.
 
