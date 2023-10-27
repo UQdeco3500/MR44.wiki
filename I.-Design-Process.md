@@ -1,6 +1,5 @@
 # ***Design Prototype***
-
-![](https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/MR44_4dDesignPrototype.pdf)
+https://github.com/UQdeco3500/MR44/blob/main/Trade%20Show/MR44_4dDesignPrototype.pdf
 
 # ***Poster***
 
